@@ -14,12 +14,12 @@ repo_name = "Analysis API Sources"
 nav = [
   { "Kotlin Analysis API" = "index.md" },
   { "Documentation" = [
-    "topics/Fundamentals.md",
     { "Setup" = [
       "topics/IntelliJ-Plugins.md",
       "topics/Standalone.md",
       "topics/Standalone-Project-Structure.md",
     ] },
+    "topics/Fundamentals.md",
     "topics/Symbols.md",
     "topics/Types.md",
     "topics/Annotations.md",
