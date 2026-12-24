@@ -2,6 +2,8 @@
 tags:
  - jvm
 title: "analysis-api"
+hide:
+ - toc
 ---
 
 # analysis-api

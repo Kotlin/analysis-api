@@ -2,6 +2,8 @@
 tags:
  - jvm
 title: "analysis-api-standalone"
+hide:
+ - toc
 ---
 
 # analysis-api-standalone
