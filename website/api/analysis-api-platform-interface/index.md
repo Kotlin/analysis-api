@@ -2,6 +2,8 @@
 tags:
  - jvm
 title: "analysis-api-platform-interface"
+hide:
+ - toc
 ---
 
 # analysis-api-platform-interface

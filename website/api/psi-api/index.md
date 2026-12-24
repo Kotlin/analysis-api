@@ -2,6 +2,8 @@
 tags:
  - jvm
 title: "psi-api"
+hide:
+ - toc
 ---
 
 # psi-api
